@@ -8,7 +8,7 @@ require (
 	github.com/labstack/gommon v0.5.0
 	github.com/sirupsen/logrus v1.10.2
 	github.com/stretchr/testify v1.12.1
-	go.etcd.io/bbolt v1.5.0
+	go.etcd.io/bbolt v1.5.1
 	golang.org/x/text v0.44.0
 )
 
